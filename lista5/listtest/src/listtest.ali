@@ -1,0 +1,125 @@
+V "GNAT Lib v14"
+M P W=b
+P SS ZX
+
+RN
+RV NO_DIRECT_BOOLEAN_OPERATORS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTIONS
+RV NO_IO
+RV NO_LOCAL_ALLOCATORS
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+
+U listtest%b		listtest.adb		ac682455 NE OO SU
+W ada%s			ada.ads			ada.ali
+W ada.strings%s		a-string.ads		a-string.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W list%s		list.adb		list.ali
+Z system.concat_2%s	s-conca2.adb		s-conca2.ali
+Z system.img_int%s	s-imgint.ads		s-imgint.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.val_int%s	s-valint.ads		s-valint.ali
+
+D ada.ads		20250523110204 76789da1 ada%s
+D a-except.ads		20250523110204 e7970cd9 ada.exceptions%s
+D a-ioexce.ads		20250523110204 40018c65 ada.io_exceptions%s
+D a-stream.ads		20250523110204 119b8fb3 ada.streams%s
+D a-string.ads		20250523110204 90ac6797 ada.strings%s
+D a-sttebu.ads		20250523110204 f1ad67a2 ada.strings.text_buffers%s
+D a-stuten.ads		20250523110204 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20250523110204 9eaa38c6 ada.tags%s
+D a-textio.ads		20250523110204 34ef47de ada.text_io%s
+D a-unccon.ads		20250523110204 0e9b276f ada.unchecked_conversion%s
+D a-uncdea.ads		20250523110204 c3a8ac65 ada.unchecked_deallocation%s
+D interfac.ads		20250523110204 9111f9c1 interfaces%s
+D i-cstrea.ads		20250523110204 ffd01b9d interfaces.c_streams%s
+D list.ads		20261211160634 b8dd6805 list%s
+D listtest.adb		20261211180637 b0f66c19 listtest%b
+D system.ads		20250523110204 14286b0f system%s
+D s-conca2.ads		20250523110204 b5fb73f7 system.concat_2%s
+D s-crtl.ads		20250523110204 beb39b9e system.crtl%s
+D s-exctab.ads		20250523110204 91bef6ef system.exception_table%s
+D s-ficobl.ads		20250523110204 dc5161d4 system.file_control_block%s
+D s-imagei.ads		20250523110204 5e131ce0 system.image_i%s
+D s-imgint.ads		20250523110204 67e4edfb system.img_int%s
+D s-parame.ads		20260317171448 a1aeab5c system.parameters%s
+D s-putima.ads		20250523110204 17291fe4 system.put_images%s
+D s-secsta.ads		20250523110204 578279f5 system.secondary_stack%s
+D s-soflin.ads		20250523110204 df77073e system.soft_links%s
+D s-stache.ads		20250523110204 0b81c1fe system.stack_checking%s
+D s-stalib.ads		20250523110204 1c9580f6 system.standard_library%s
+D s-stoele.ads		20250523110204 ccded4e8 system.storage_elements%s
+D s-traent.ads		20250523110204 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20250523110204 fa2a7f59 system.unsigned_types%s
+D s-valint.ads		20250523110204 8bab724f system.val_int%s
+D s-valspe.ads		20250523110204 b0fcd073 system.val_spec%s
+D s-valuns.ads		20250523110204 f7ddb71d system.val_uns%s
+D s-valuei.ads		20250523110204 d9377ca5 system.value_i%s
+D s-vaispe.ads		20250523110204 8280550e system.value_i_spec%s
+D s-valueu.ads		20250523110204 a38d32a6 system.value_u%s
+D s-vauspe.ads		20250523110204 89269ba5 system.value_u_spec%s
+D s-vs_int.ads		20250523110204 06b6b724 system.vs_int%s
+D s-vs_uns.ads		20250523110204 e7f47a27 system.vs_uns%s
+D s-wchcon.ads		20250523110204 d9032363 system.wch_con%s
+G a e
+G c Z b b [listtest standard 5 11 none]
+G r s listt [listtest standard 5 11 none] [listtIP list 29 9 none]
+G r c none [listtest standard 5 11 none] [print list 17 14 none]
+G r c none [listtest standard 5 11 none] [push list 9 14 none]
+G r c none [listtest standard 5 11 none] [append list 10 14 none]
+G r c none [listtest standard 5 11 none] [isempty list 6 13 none]
+G r c none [listtest standard 5 11 none] [pop list 8 13 none]
+G r c none [listtest standard 5 11 none] [length list 19 13 none]
+G r c none [listtest standard 5 11 none] [get list 12 13 none]
+G r c none [listtest standard 5 11 none] [put list 13 14 none]
+G r c none [listtest standard 5 11 none] [insert list 14 14 none]
+G r c none [listtest standard 5 11 none] [delete list 15 14 none]
+G r c none [listtest standard 5 11 none] [clean list 18 14 none]
+X 1 ada.ads
+16K9*Ada 20e8 15|1r6 1r23 2r6 2r23 24r10
+X 5 a-string.ads
+16K13*Strings 35e16 15|2w10 2r27
+X 9 a-textio.ads
+58K13*Text_IO 785e16 15|1w10 1r27 24r14
+515U14*Put 15|23s10 36s7 50s13
+535U14*Get_Line 15|24s22 38s10
+565U14*Put_Line 15|29s16 55s13 59s13 62s16 64s16 69s16 71s16 77s16 80s16
+. 86s16 89s16 94s16 97s16 101s13 103s13
+604X4*End_Error 15|40r15
+X 14 list.ads
+3K9*List 36e9 15|3w6 6r11 51r13 54r13 58r13 61r16 64r44 68r29 71r44 76r29
+. 79r16 85r29 88r16 93r29 96r16 100r13 108r4
+4R9*ListT 33e14 15|6r16
+6V13*IsEmpty{boolean} 15|61s21
+8V13*Pop{integer} 15|64s49
+9U14*Push 15|54s18
+10U14*Append 15|58s18
+12V13*Get{integer} 15|71s49
+13U14*Put 15|79s21
+14U14*Insert 15|88s21
+15U14*Delete 15|96s21
+17U14*Print 15|51s18
+18U14*Clean 15|100s18 108s9
+19V13*Length{integer} 15|68s34 76s34 85s34 93s34
+X 15 listtest.adb
+5U11*Listtest 5b11 109l5 109t13
+6r4 L{14|4R9} 51r25 54m24 54r24 58m26 58r26 61r30 64m54 64r54 68r42 71r54
+. 76r42 79m26 79r26 85r42 88m29 88r29 93r42 96m29 96r29 100m25 100r25 108m16
+. 108r16
+7a4 Buf{string} 24m32 26r35 38m20 45r35
+8i4 Leng{natural} 24m37 26r45 38m25 45r45
+10V13 Img{string} 10b13 10>18 18l8 18t11 64s39 71s39
+10i18 X{integer} 11r45
+11a7 S{string} 13r10 13r13 14r17 14r20 14r35 16r17
+20V13 Read_Integer{integer} 20b13 20>27 32l8 32t20 53s18 57s18 67s18 74s18
+. 75s18 83s18 84s18 92s18
+20a27 Prompt{string} 23r15
+33i4 i{integer} 67m13 68r16 68r25 71r57 74m13 76r16 76r25 79r29 83m13 85r16
+. 85r25 88r32 92m13 93r16 93r25 96r32
+33i7 e{integer} 53m13 54r27 57m13 58r29 75m13 79r32 84m13 88r35
+45a10 Cmd{string} 47r13 49r16 52r16 56r16 60r16 66r16 73r16 82r16 91r16 99r16
+
